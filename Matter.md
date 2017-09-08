@@ -20,7 +20,7 @@ new Matter({
 })
 ```
 
-Since Meta has a concept of recursive instantiation this es equivalent to:
+Since Meta has a concept of _recursive instantiation_ this es equivalent to:
 
 ```javascript
 

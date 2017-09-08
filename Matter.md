@@ -5,11 +5,36 @@ new Matter({
 
     graphics: new Graphics({
 
-        geometry: new Cube()
+        geometry: new Cube({
+            
+            width: 5,
+            height: 5,
+            length: 5
+
+        }, true)
 
     }, true),
 
     physics: new Physics()
 
-}, true)
+})
 ```
+
+Since Meta has the concept of recursive instantiation this es equivalent to:
+
+```javascript
+
+new Graphics({
+
+    geometry: new Cube({
+            
+        width: 5,
+        height: 5,
+        length: 5
+
+    }, true)
+
+})
+
+```
+

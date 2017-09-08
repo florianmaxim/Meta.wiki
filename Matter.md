@@ -37,7 +37,7 @@ new Graphics({
 })
 
 ```
-As well as:
+As well as simply:
 
 ```javascript
 

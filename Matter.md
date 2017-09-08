@@ -50,4 +50,4 @@ new Cube({
 })
 
 ```
-[![Alt text](https://i.ytimg.com/vi/fFsjfx0eXbU/2.jpg?time=0908912625818)](https://www.youtube.com/watch?v=fFsjfx0eXbU)
+[![Alt text](https://imgur.com/1AUpZUR)](https://www.youtube.com/watch?v=fFsjfx0eXbU)

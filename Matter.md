@@ -1,3 +1,5 @@
+[![Alt text](http://i.imgur.com/1AUpZUR.png)](https://www.youtube.com/watch?v=fFsjfx0eXbU)
+
 A Matter object always contains at least a **Graphics** and a **Physics** object.
 
 ```javascript
@@ -50,4 +52,4 @@ new Cube({
 })
 
 ```
-[![Alt text](http://i.imgur.com/1AUpZUR.png)](https://www.youtube.com/watch?v=fFsjfx0eXbU)
+

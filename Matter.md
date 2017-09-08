@@ -1,4 +1,4 @@
-A Matter object always contains at least a **graphics** and a **physics** object.
+A Matter object always contains at least a **Graphics** and a **Physics** object.
 
 ```javascript
 new Matter({

@@ -37,4 +37,17 @@ new Graphics({
 })
 
 ```
+As well as:
+
+```javascript
+
+new Cube({
+            
+    width: 5,
+    height: 5,
+    length: 5
+
+})
+
+```
 

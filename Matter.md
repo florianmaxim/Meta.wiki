@@ -22,7 +22,8 @@ new Matter({
 })
 ```
 
-Since Meta has a concept of _recursive instantiation_ this es equivalent (It return exactly the same Matter object as the above) to:
+Since Meta has a concept of _recursive instantiation_ this es equivalent to:
+(It return exactly the same Matter object as the one above)
 
 ```javascript
 
@@ -39,7 +40,8 @@ new Graphics({
 })
 
 ```
-As well as simply (also return exactly the same Matter object as on top):
+As well as simply:
+(also returns exactly the same Matter object as on top)
 
 ```javascript
 

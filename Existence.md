@@ -2,7 +2,7 @@ Existence **starts** end **ends**.
 
 Existence objects can be assigned to Matter objects:
 
-```javascript
+`javascript
 new Matter({
 
   graphics: new Graphics({
@@ -23,4 +23,4 @@ new Matter({
     
   }, true)
 
-})```
+})`

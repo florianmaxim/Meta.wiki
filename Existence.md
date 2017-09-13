@@ -18,9 +18,10 @@ new Matter({
   }, true),
 
   existence: new Existence({
-    
-    end: new Date(1505251500000)
-    
+
+    start: new Date().plus('s', 10),  //Start in 10 seconds
+    end: new Date().plus('s', 20) //End in 20 Seconds
+
   }, true)
 
 })

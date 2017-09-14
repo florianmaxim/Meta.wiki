@@ -1,6 +1,6 @@
-Existence **starts** end **ends**.
+Existence can be assigned to [Matter](../wiki/3.-Matter).
 
-Existence objects can be assigned to Matter objects:
+Existence **starts** end **ends**.
 
 ```javascript
 new Matter({

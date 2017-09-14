@@ -4,16 +4,16 @@ through the necessary parent elements and creates them if do not exist yet.
 Passing a true flag as a last parameter prevent Meta from doing so and returns
 an instance of the object itself. 
 
-To create a simple Cube, all you need in Meta is this:
+To create a simple Cube, all you need in Meta is:
 
-[Example 1]
+[Example 1]:
 ```javascript
 new Cube()
 ```
 
-What it actually returns is this:
+What it actually returns is:
 
-[Example 2]
+[Example 2]:
 ```javascript
 new Space({
 
@@ -54,7 +54,7 @@ new Matter({
    })
 ```
 
-As well as this:
+As well as:
 
 [Example 4]:
 ```javascript
@@ -86,7 +86,7 @@ new Graphics({
 
 })
 ```
-And finally:
+And finally, as well as:
 
 [Example 6]:
 ```javascript

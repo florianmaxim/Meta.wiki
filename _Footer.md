@@ -1,1 +1,1 @@
-[Meta](../wiki/Home) | [Space](../wiki/1.-Space) | [Matter](../wiki/2.-Matter)
+[Meta](../wiki/Home) | [1. Space](../wiki/1.-Space) | [2. Matter](../wiki/2.-Matter)

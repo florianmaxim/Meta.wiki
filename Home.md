@@ -1,6 +1,8 @@
-### Start learning spatial programming!
+Welcome to Meta.js - The (Virtual) Space Library. 👩‍🚀 🚀
 
-# Overview
+Start into spatial programming! 👩‍🚀 🚀 
+
+## Overview
 
 1. [Introduction](../wiki/1.-Introduction)
 2. [Space](../wiki/2.-Space)

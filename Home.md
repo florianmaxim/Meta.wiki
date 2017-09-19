@@ -1,6 +1,6 @@
 Welcome to Meta.js - The (Virtual) Space Library. 👩‍🚀 🚀
 
-Start into spatial programming! 👩‍🚀 🚀 
+Your start into spatial programming! 👩‍🚀 🚀 
 
 ## Overview
 

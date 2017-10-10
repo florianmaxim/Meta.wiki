@@ -21,12 +21,11 @@ on('[Event]', [Handler](Data))
 
 ### Trigger
 
-|         | Mobile     | Desktop   | Head Mounted Display |
-|---------|------------|-----------|----------------------|
-| point   | Touchmove  | Mousemove | Controller available |
-| touch   | Touchstart | Mousedown | Trigger pulled       |
-| release | Touchend   | mouseup   | Trigger released     |
-
+|         | Mobile           | Desktop                                                             | Head Mounted Display                                                           |
+|---------|------------------|---------------------------------------------------------------------|--------------------------------------------------------------------------------|
+| point   | {position, hand} | Start when a cursor enter the screen  and ends when it leaves.      | Starts when at least one controller is available and never ends.               |
+| touch   | {position, hand} | Starts when the mouse is pressed down and ends when it's released.  | Starts when a controller's main trigger is pulled and ends when it's released. |
+| release | {position, hand} | Started when the pressed mouse is released ends directly.           | Starts when a pulled controller trigger is released and ends directly after.   |
 ### Data 
 
 |         | Mobile           | Desktop    | Head Mounted Display |

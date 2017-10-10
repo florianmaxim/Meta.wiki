@@ -3,11 +3,11 @@ In Meta events are defined as *spatial actions*, an action that can be performed
 Unlimited Events can be applied on [Matter](../wiki/3.-Matter) and [Space](../wiki/2.-Space) using the the **.on** method:
 
 ```javascript
-on('[Event]', [Handler])
+on('[Event]', [Handler](Data))
 ```
 [Event] can be a string of: **'point'** **'touch'** **'release'**
 
-[Handler] is a function.
+[Handler] is a function that receives an object with the event's data.
 
 ## Example:
 

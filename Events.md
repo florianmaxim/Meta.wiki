@@ -1,4 +1,5 @@
 In Meta events are defined as *spatial actions*, an action that can be performed in three dimensional space.
+
 Unlimited Events can be applied on [Matter](../wiki/3.-Matter) and [Space](../wiki/2.-Space) using the the **.on** method:
 
 ```javascript

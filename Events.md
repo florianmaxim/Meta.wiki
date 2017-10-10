@@ -1,3 +1,4 @@
+In Meta events are defined as *spatial actions*. 
 The following events can be applied on [Matter](../wiki/3.-Matter) and [Space](../wiki/2.-Space):
 
 **point**

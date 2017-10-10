@@ -16,8 +16,18 @@ Unlimited Events can be applied to by providing it to the **.on** method:
 ```
 ## Event definitions
 
+### Trigger
+
 |         | Mobile     | Desktop   | Head Mounted Display |
 |---------|------------|-----------|----------------------|
 | point   | Touchmove  | Mousemove | Controller available |
 | touch   | Touchstart | Mousedown | Trigger pulled       |
 | release | Touchend   | mouseup   | Trigger released     |
+
+### Data 
+
+|         | Mobile           | Desktop    | Head Mounted Display |
+|---------|------------------|------------|----------------------|
+| point   | {position, hand} | {position} | {position, hand}     |
+| touch   | {position, hand} | {position} | {position, hand}     |
+| release | {position, hand} | {position} | {position, hand}     |

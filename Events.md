@@ -1,17 +1,19 @@
 In Meta events are defined as *spatial actions*, an action that can be performed in three dimensional space.
-
-The following events can be applied on [Matter](../wiki/3.-Matter) and [Space](../wiki/2.-Space):
-
-**point**
-**touch**
-**release**
-
-Unlimited Events can be applied to by providing it to the **.on** method:
+Unlimited Events can be applied on [Matter](../wiki/3.-Matter) and [Space](../wiki/2.-Space) using the the **.on** method:
 
 ```javascript
-.on([EVENT], (_this) => {   
-    // Do fancy stuff in space like
-    _this.color('gold')
+on('[Event]', [Handler])
+```
+[Event] can be a string of: **'point'** **'touch'** **'release'**
+
+[Handler] is a function.
+
+## Example:
+
+```javascript
+.on('point', (there) => {   
+    // Do fancy stuff in space like leaving a cube.
+    new Cube().set(there);
 })
 ```
 ## Event definitions

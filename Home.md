@@ -33,7 +33,7 @@ You create a Cube by typing *new Cube()*, a Sphere with *new Sphere()*, etc.
 Whatever you create you will always get a *Meta* object back, unless you passed a false argument as a last parameter to the constructor.
 
 ```javascript
-new Cube()
+new Cube();
 ```
 
 is equivalent to:
@@ -46,7 +46,7 @@ new Meta({
         geometry: new Cube(false)
 
     }, false)
-})
+});
 ```
 
 This pseudo recursive principle is one of the main concepts of Meta.js that quickly leads you to results but still leaves you the option for customisation.

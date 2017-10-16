@@ -20,7 +20,7 @@ Super abstract, lets get back to real life: You want a cube. Everyone wants cube
 All you got to do is create (instantiate) a Cube:
 
 ```javascript
-new Cube()
+new Cube();
 ```
 
 You don't *have* take care about any surrounding framework, or render loops or whatever.

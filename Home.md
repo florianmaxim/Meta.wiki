@@ -13,12 +13,28 @@ For example if you want to create a 3D image slider it's not.
 
 As you may have already guessed you create *Meta* objects in Meta.js.
 
+A Meta object is the concept or the idea of an object.
+It can be graphical object, a physical object ('body') or simply the idea of something that 'is there' (and might become physical or graphical present later).
+
+Super abstract, lets get back to real life: You want a cube. Everyone wants cubes.
+All you got to do is create (instantiate) a Cube:
+
+```javascript
+new Cube()
+```
+
+You don't *have* take care about any surrounding framework, or render loops or whatever.
+If you create a new Meta object, like a cube, all of that is already there.
+
+But. You *can*. You can modify the renderer, the render loop or whatever. If you have the desire to do so.
+
 
 ## Overview
 
-1. [Introduction](../wiki/1.-Introduction)
-2. [Space](../wiki/2.-Space)
-3. [Matter](../wiki/3.-Matter)
-3.1. [Matter | Existence](../wiki/3.-Matter-|-Existence)
-3.2. [Matter | Life](../wiki/3.-Matter-|-Life)
-3.3. [Matter | Events](../wiki/3.-Matter-|-Events)
+* [Introduction](../wiki/Home)
+* [Space](../wiki/Space)
+* [Meta](../wiki/Meta)
+* [Existence](../wiki/Existence)
+* [Life](../wiki/Life)
+* [Graphics](../wiki/Graphics)
+* [Physics](../wiki/Physics)

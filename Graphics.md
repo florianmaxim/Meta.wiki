@@ -2,7 +2,7 @@ A *Graphics* instance represents the visual appearance of a *Meta* object.
 
 Graphics can be assigned to [Meta](../wiki/Meta).
 
-Keep in mind: A meta object can also exist without a visual appearance. Even the physical representation can exist and affect other Meta objects with having a visual representation, meaning not being visible.
+Keep in mind: A meta object can also exist without a visual appearance. Even the physical representation can exist and affect other Meta objects without having a visual representation, meaning not being visible.
 
 ## Constructor:
 The Constructor swallows properties using the following pattern:

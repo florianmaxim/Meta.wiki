@@ -7,11 +7,11 @@ In order to understand Meta.js you have to make yourself aware of the perspectiv
 Meta.js puts the user in a fully immersive first person perspective in virtual reality. 
 If you are about to create a experience in which the user moves and acts in virtual space Meta.js is your choice.
 
-For example if you want to create a 3D Image Slider it's not.
-
+For example if you want to create a 3D image slider it's not.
 
 ## How to start
 
+As you may have already guessed you create *Meta* objects in Meta.js.
 
 
 ## Overview

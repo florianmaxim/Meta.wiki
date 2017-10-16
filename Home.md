@@ -1,6 +1,18 @@
-Welcome to Meta.js - The (Virtual) Space Library. 👩‍🚀 🚀
+Welcome to 👩‍🚀 Meta.js - The (Virtual) Space Library.  🚀
 
-Your start into spatial programming! 👩‍🚀 🚀 
+## What is Meta.js and what it's not
+
+In order to understand Meta.js you have to make yourself aware of the perspective it takes.
+
+Meta.js puts the user in a fully immersive first person perspective in virtual reality. 
+If you are about to create a experience in which the user moves and acts in virtual space Meta.js is your choice.
+
+For example if you want to create a 3D Image Slider it's not.
+
+
+## How to start
+
+
 
 ## Overview
 

@@ -1,6 +1,6 @@
 A *Space* instance represents the three dimensional space of Meta objects.
 
-To precise it represents the visual three dimensional space in which graphical representations (a Graphics() object) of *Meta* objects are visible.
+To precise it represents the visual three dimensional space in which graphical representations of *Meta* objects are visible.
 
 *Space* can contain [Meta](../wiki/Meta) objects.
 

@@ -56,7 +56,7 @@ This pseudo recursive principle is one of the main concepts of Meta.js that quic
 | Void   | World     | Space      | Cycle  |
 |--------|-----------|------------|--------|
 | *Data* | *Physics* | *Graphics* | *Time* |
-| Meta   | Body      | Shape      | Cycle  |
+| Meta   | Body      | Shape      | Unit   |
 
 
 ## Overview

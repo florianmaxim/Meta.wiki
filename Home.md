@@ -51,7 +51,12 @@ new Meta({
 
 This pseudo recursive principle is one of the main concepts of Meta.js that quickly leads you to results but still leaves you the option for customisation.
 
+## The Architecture
 
+| Void   | World     | Space      | Cycle  |
+|--------|-----------|------------|--------|
+| *Data* | *Physics* | *Graphics* | *Time* |
+| Meta   | Body      | Shape      | Cycle  |
 
 
 ## Overview

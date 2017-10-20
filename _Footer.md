@@ -1,1 +1,1 @@
-[Introduction](../wiki/Home) | [Space](../wiki/Space) | [Meta](../wiki/Meta) | [Graphics](../wiki/Graphics) | [Physics](../wiki/Physics) | [Life](../wiki/Life) | [Existence](../wiki/Existence)
+[Introduction](../wiki/Home) | [Space](../wiki/Space) | [Meta](../wiki/Meta) | [Graphics](../wiki/Graphics) | [Physics](../wiki/Physics) | [Life](../wiki/Life) | [Cycle](../wiki/Cycle)

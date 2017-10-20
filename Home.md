@@ -62,9 +62,8 @@ This pseudo recursive principle is one of the main concepts of Meta.js that quic
 ## Overview
 
 * [Introduction](../wiki/Home)
-* [Space](../wiki/Space)
 * [Meta](../wiki/Meta)
-* [Existence](../wiki/Existence)
+* [Space](../wiki/Space)
 * [Life](../wiki/Life)
 * [Graphics](../wiki/Graphics)
 * [Physics](../wiki/Physics)

@@ -32,6 +32,10 @@ new Cube({physics: null})
 
 ### World
 
+A meta object's physical world can be defined directly or by it's index.
+
+*Directly:*
+
 ```javascript
 let a = new World({
   gravity: {
@@ -59,3 +63,25 @@ new Cube({physics: new Physics({
   })
 });
 ```
+
+*Index:*
+
+new Cube({
+  physics: new Physics({
+    gravity: {x:0,y:1,z:0} //  World 0
+  })
+});
+
+new Cube({
+  physics: new Physics({
+    gravity: {x:0,y:-1,z:0} // World 1
+  })
+});
+
+new Sphere(); //(on default)   World 1
+
+new Sphere({
+  physics: new Physics({
+    world: 0   //(specified)   World 0
+  })
+});

@@ -66,22 +66,30 @@ new Cube({physics: new Physics({
 
 *Index:*
 
-new Cube({
-  physics: new Physics({
-    gravity: {x:0,y:1,z:0} //  World 0
+```javascript
+let a = new World({
+  gravity: {
+    x:0,
+    y:-5,
+    z:0
+  }
+});
+
+let b = new World({
+  gravity: {
+    x:0,
+    y:5,
+    z:0
+  }
+});
+
+new Cube({physics: new Physics({
+  world: 0
   })
 });
 
-new Cube({
-  physics: new Physics({
-    gravity: {x:0,y:-1,z:0} // World 1
+new Cube({physics: new Physics({
+  world: 1
   })
 });
-
-new Sphere(); //(on default)   World 1
-
-new Sphere({
-  physics: new Physics({
-    world: 0   //(specified)   World 0
-  })
-});
+```

@@ -2,7 +2,7 @@ One of the core principles of a Meta object is that it can have various and mult
 
 The Physics of a meta object consists of two instances.
 
-A *body* instance that defines the meta object's physical properties (size, rotation, friction, etc.) and a *World* instance that contains the body object.
+A *body* instance that defines the meta object's physical properties (size, rotation, friction, etc.) and a *World* instance that contains the body object (as well as other physical bodies that affect each other).
 
 ```javascript
 new Cube({

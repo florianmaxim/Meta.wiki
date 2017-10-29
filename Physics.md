@@ -29,3 +29,33 @@ Passing a null argument as a physics property will avoid to assign any physical 
 ```javascript
 new Cube({physics: null})
 ```
+
+### World
+
+```javascript
+let a = new World({
+  gravity: {
+    x:0,
+    y:-5,
+    z:0
+  }
+});
+
+let b = new World({
+  gravity: {
+    x:0,
+    y:5,
+    z:0
+  }
+});
+
+new Cube({physics: new Physics({
+  world: a
+  })
+});
+
+new Cube({physics: new Physics({
+  world: b
+  })
+});
+```

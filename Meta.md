@@ -8,7 +8,7 @@ Matter must be assigned to [Space](../wiki/2.-Space).
 * [Graphics](../wiki/3.-Matter---Graphics) can be assigned to [Matter](../wikiw/3.-Matter).
 
 ```javascript
-new Matter({
+new Meta({
 
     graphics: new Graphics({
 

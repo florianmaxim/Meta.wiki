@@ -1,6 +1,6 @@
 > In the classical physics observed in everyday life, matter is any substance that has mass and takes up space by having volume. - [Matter(Wikipedia)](https://en.wikipedia.org/wiki/Matter)
 
-Meta must be assigned to [Space](../wiki/2.-Space).
+Meta objects must be assigned to [Space](../wiki/2.-Space).
 
 * [Existence](../wiki/3.-Matter---Existence) can be assigned to [Matter](../wikiw/3.-Matter).
 * [Life](../wiki/3.-Matter---Life) can be assigned to [Matter](../wikiw/3.-Matter).
